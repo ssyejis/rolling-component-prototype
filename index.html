@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>공지사항 롤링</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/notice.css" />
+</head>
+<body>
+  <!-- 공지사항 영역 -->
+  <div class="notice">
+    <span class="notice__title">공지사항</span>
+    <ul class="notice__list">
+      <li class="noticeItem" data-id="1">
+        <a href="#none" class="link">
+          <span class="content">1. 공지사항 내용이 길면 마우스 오버시 툴팁이 나타나게 됩니다. 마우스를 한번 오버해보세요.</span>
+        </a>
+      </li>
+      <li class="noticeItem" data-id="2">
+        <a href="#none" class="link">
+          <span class="crucial">중요</span>
+          <span class="content">2.TASCM DB의 MDM 배포 테이블 변경 및 사용 안내</span>
+        </a>
+      </li>
+      <li class="noticeItem" data-id="3">
+        <a href="#none" class="link">
+          <span class="content">3. Github Copilot 업데이트 (필요시 IDE 업그레이드)</span>
+        </a>
+      </li>
+    </ul>
+    <div class="notice__function">
+        <button type="button" class="prev">
+            <i class="fa-solid fa-caret-up" style="color:#fff;"></i>
+        </button>
+        <button type="button" class="next">
+            <i class="fa-solid fa-caret-down" style="color:#fff;"></i>
+        </button>
+    </div>
+  </div>
+  <script src="js/plugin.js"></script>
+
+  <script src="js/rollingNotice.js"></script>
+</body>
+</html>
